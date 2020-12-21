@@ -13,7 +13,7 @@ _Defines a new function with compiled value._<br>
 **`yield value`**: Initial value. (_Immediately compiled._)
 
 ***
-#### `defI(memory) -> value`
+#### `set(memory) -> value`
 _Sets a function's value._<br>
 **`memory`**: Function<br>
 **`yield value`**: Initial value. (_Immediately compiled._)
