@@ -42,7 +42,7 @@ Literals can be one of four types:
 * A string (defined with double quotes and like any other language)
 * A number (it's a number)
 * A boolean (true or false)
-* A memory literal (basically a string defined with angle brackets. [[see more|indepth-memory-literals]])
+* A memory literal (basically a string defined with angle brackets. [[see more|In-Depth:-Memory-literals]])
 
 They are static values which **cannot** be changed.
 
@@ -71,4 +71,4 @@ Default function you can use include:
 * `set(memory) -> value`
   Sets a **already created** value.
 
-The full list is [[here|indepth-function-list]].
+The full list is [[here|In-Depth:-Function-List]].
