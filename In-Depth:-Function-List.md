@@ -1,7 +1,7 @@
 _Full list of functions and descriptions_
 
 ***
-#### `def(memory) -> value
+#### `def(memory) -> value`
 _Defines a new function._<br>
 **`memory`**: Memory literal to store value in.<br>
 **`yield value`**: Initial value.
