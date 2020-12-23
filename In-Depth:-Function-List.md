@@ -66,7 +66,7 @@ _Attempts to parse value as an integer_<br>
 **`value`**: Value
 
 ***
-#### `scope(memory) -> block`
+#### `obj(memory) -> block`
 _Creates and exposes a scope_<br>
 **`memory`**: Memory to expose to<br>
 **`yield block`**: Block
