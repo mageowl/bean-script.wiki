@@ -4,6 +4,6 @@ You can load a module in using the need operator (`<!module_name>`).
 
 Current default modules include:
 
-* [[web|Module-web]]
-* [[math|Module-math]]
-* [[system|Module-system]]
+* [[web|web-Module]]
+* [[math|math-Module]]
+* [[system|system-Module]]
