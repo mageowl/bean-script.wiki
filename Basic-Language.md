@@ -22,7 +22,7 @@ You can make functions using `def`
 ```
 
 On line 1, we call `def`, and pass in a **memory** literal. This will be the name of our function.
-We then use the arrow (`->`) operator to pass in a **yield**. A yield is like a extra parameter, but it can be a block. You can also use a yield without using parentheses. In your own functions the `yield` function will give you the result of the yield.
+We then use the arrow (`->`) operator to pass in a **yield**. A yield is like a extra parameter, but it can be a block. You can also use a yield without using parentheses.
 
 And line 2 is just a **line comment** (`*`).
 
