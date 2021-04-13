@@ -81,7 +81,7 @@ _If statement._<br>
 #### `unless(condition) -> then`
 _Unless statement. (Opposite of if.)_<br>
 **`condition`**: Condition to check<br>
-**`yield then`**: Block to run if condition is true.
+**`yield then`**: Block to run if condition is false.
 
 ***
 #### `not(value)`
