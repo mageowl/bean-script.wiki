@@ -23,8 +23,8 @@ the_answer: 42
 Constants can never be modified:
 
 ```bean-script
-const(<are_hotdogs_sandwiches>): false
-are_hotdogs_sandwiches: true # error!
+const(<are_hotdogs_sandwiches>): true
+are_hotdogs_sandwiches: false # error!
 ```
 
 Functions can be created using the `fn` function.
